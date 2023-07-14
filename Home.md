@@ -1,41 +1,40 @@
-# Welcome
+# ELESTG30 - Stage
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+In deze wiki is de belangrijkste informatie over stage ELESTG30 van de opleiding Elektrotechniek aan Hogeschool Rotterdam te vinden. 
 
-## Wiki features
+## Algemene informatie
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. The [Bitbucket documentation](https://confluence.atlassian.com/x/FA4zDQ) has more information about using a wiki.
+De cursushandleiding bevat de belangrijkste informatie over stage
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+- [STG30\_Cursushandleiding.pdf](Handleidingen/StageHandleiding.pdf) 
 
-Go ahead and try:
+Er is tevens een handleiding voor bedrijven.
 
-```
-$ git clone https://bitbucket.org/HR_ELEKTRO/stg30.git/wiki
-```
+- [STG30\_Bedrijfshandleiding.pdf](Handleidingen/Stagehandleiding-bedrijven.pdf) 
+ 
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+## Documenten
 
-## Syntax highlighting
-
-
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
+De meest gebruikte documenten van deze cursus zijn hieronder verzameld. 
 
 
-Here's an example of some Python code:
+### Beoordelingsdocumenten
 
-```python
+De beoordelingsformulieren van de bedrijfsbegeleider: 
 
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
+- STG30\_Tussentijdse beoordeling [docx](Beoordelingen/Tussenbeoordeling-bedrijfsleider-23_24.docx) [pdf](Beoordelingen/Tussenbeoordeling-bedrijfsleider-23_24.pdf)
+- STG30\_Eindbeoordeling [docx](Beoordelingen/Eindbeoordeling-bedrijfsleider-23_24.docx) [pdf](Beoordelingen/Eindbeoordeling-bedrijfsleider-23_24.pdf)
 
 
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
+De cijferindicatoren per competentie: 
+
+- STF30\_Cijferindicatoren [pdf](Beoordelingen/CijferindicatorenSTG30-assessment.pdf)
 
 
-Have fun!
+Beoordelingsformulier dat dient te worden ingevuld tijdens het assessment:
+
+- STG30\_Beoordelingsformulier [docx](Beoordelingen/Eindbeoordeling_Verslag_Assessment-V7.docx) [pdf](Beoordelingen/Eindbeoordeling_Verslag_Assessment-V7.pdf)
+
+## Disclaimer
+
+De informatie op deze wiki is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/afs30/issues) aan.
