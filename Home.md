@@ -28,7 +28,7 @@ De cijferindicatoren per competentie:
 
 Beoordelingsformulier dat dient te worden ingevuld tijdens het assessment:
 
-- STG30\_Beoordelingsformulier [docx](Beoordelingen/Eindbeoordeling_Verslag_Assessment.docx) [pdf](Beoordelingen/Eindbeoordeling_Verslag_Assessment-V7.pdf)
+- STG30\_Beoordelingsformulier [docx](Beoordelingen/Eindbeoordeling_Verslag_Assessment-V7.docx) [pdf](Beoordelingen/Eindbeoordeling_Verslag_Assessment-V7.pdf)
 
 ## Disclaimer
 
