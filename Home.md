@@ -11,9 +11,14 @@ De cursushandleiding bevat de belangrijkste informatie over stage
 Er is tevens een handleiding voor bedrijven.
 
 - [STG30\_Bedrijfshandleiding.pdf](Handleidingen/Stagehandleiding-bedrijven.pdf) 
- 
 
-### Beoordelingsdocumenten
+## Voorbereidingsdocumenten
+
+Na het goedkeuren van je stageopdracht dien je een gegevensformulier in te (laten) vullen, zodat wij over alle benodigde informatie beschikken.
+
+- STG30\_Gegevens Formulier [docx](Voorbereidingsdocumenten/GegevensFormulierSTG30.docx)
+
+## Beoordelingsdocumenten
 
 De beoordelingsformulieren van de bedrijfsbegeleider: 
 
