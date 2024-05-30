@@ -18,6 +18,10 @@ Na het goedkeuren van je stageopdracht dien je een gegevensformulier in te (late
 
 - STG30\_Gegevens Formulier [docx](Voorbereidingsdocumenten/GegevensFormulierSTG30.docx)
 
+Wanneer je een docent toegewezen hebt gekregen als stagebegeleider, dan kan je het stagecontract invullen. Let op dat je het document volledig invult. De periode is alvast ingevuld, maar pas deze aan als je later begint
+
+- STG30\_Stagecontract [docx](model-stageovereenkomst-februari-2019-def.docx)
+
 ## Beoordelingsdocumenten
 
 De beoordelingsformulieren van de bedrijfsbegeleider: 
