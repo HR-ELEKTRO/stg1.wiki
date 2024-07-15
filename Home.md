@@ -31,7 +31,7 @@ De beoordelingsformulieren van de bedrijfsbegeleider:
 
 De beoordelingshandleiding: 
 
-- STG30\Beoordelingshandleiding [pdf](Beoordelingsdocumenten/Beoordelingshandleiding.pdf)
+- STG30\_Beoordelingshandleiding [pdf](Beoordelingsdocumenten/Beoordelingshandleiding.pdf)
 
 Beoordelingsformulier dat dient te worden ingevuld tijdens het assessment:
 
