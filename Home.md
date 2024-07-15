@@ -26,18 +26,16 @@ Wanneer je een docent toegewezen hebt gekregen als stagebegeleider, dan kan je h
 
 De beoordelingsformulieren van de bedrijfsbegeleider: 
 
-- STG30\_Tussentijdse beoordeling [docx](Beoordelingen/Tussenbeoordeling-bedrijfsleider.docx) [pdf](Beoordelingen/Tussenbeoordeling-bedrijfsleider.pdf)
-- STG30\_Eindbeoordeling [docx](Beoordelingen/Eindbeoordeling-bedrijfsleider.docx) [pdf](Beoordelingen/Eindbeoordeling-bedrijfsleider.pdf)
+- STG30\_Tussentijdse beoordeling [docx](Beoordelingsdocumenten/Tussenbeoordeling-bedrijfsleider.docx) [pdf](Beoordelingsdocumenten/Tussenbeoordeling-bedrijfsleider.pdf)
+- STG30\_Eindbeoordeling [docx](Beoordelingsdocumenten/Eindbeoordeling-bedrijfsleider.docx) [pdf](Beoordelingsdocumenten/Eindbeoordeling-bedrijfsleider.pdf)
 
+De beoordelingshandleiding: 
 
-De cijferindicatoren per competentie: 
-
-- STF30\_Cijferindicatoren [pdf](Beoordelingen/CijferindicatorenSTG30-assessment.pdf)
-
+- STG30\Beoordelingshandleiding [pdf](Beoordelingsdocumenten/Beoordelingshandleiding.pdf)
 
 Beoordelingsformulier dat dient te worden ingevuld tijdens het assessment:
 
-- STG30\_Beoordelingsformulier [docx](Beoordelingen/Eindbeoordeling_Verslag_Assessment-V7.docx) [pdf](Beoordelingen/Eindbeoordeling_Verslag_Assessment-V7.pdf)
+- STG30\_Beoordelingsformulier [docx](Beoordelingsdocumenten/Eindbeoordeling_Verslag_Assessment-V7.docx) [pdf](Beoordelingsdocumenten/Eindbeoordeling_Verslag_Assessment-V7.pdf)
 
 ## Disclaimer
 
