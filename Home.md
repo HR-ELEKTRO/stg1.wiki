@@ -37,6 +37,10 @@ Beoordelingsformulier dat dient te worden ingevuld tijdens het assessment:
 
 - STG30\_Beoordelingsformulier [docx](Beoordelingsdocumenten/Eindbeoordeling_Verslag_Assessment-V7.docx) [pdf](Beoordelingsdocumenten/Eindbeoordeling_Verslag_Assessment-V7.pdf)
 
+## Handige documenten
+
+- Een handleiding voor het [gebruik van generatieve AI](Handleidingen/GebruikAI.pdf.pdf)
+
 ## Disclaimer
 
 De informatie op deze wiki is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/afs30/issues) aan.
