@@ -39,7 +39,7 @@ Beoordelingsformulier dat dient te worden ingevuld tijdens het assessment:
 
 ## Handige documenten
 
-- Een handleiding voor het [gebruik van generatieve AI](Handleidingen/GebruikAI.pdf.pdf)
+- Een handleiding voor het [gebruik van generatieve AI](Handleidingen/GebruikAI.pdf)
 
 ## Disclaimer
 
