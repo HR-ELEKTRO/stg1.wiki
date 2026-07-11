@@ -1,6 +1,6 @@
-# ELESTG30 - Stage
+# ELESTG1 - Stage
 
-In deze wiki is de belangrijkste informatie over stage ELESTG30 van de opleiding Elektrotechniek aan Hogeschool Rotterdam te vinden. 
+In deze wiki is de belangrijkste informatie over stage ELESTG1 van de opleiding Elektrotechniek aan Hogeschool Rotterdam te vinden. 
 
 ## Algemene informatie
 
@@ -43,4 +43,4 @@ Beoordelingsformulier dat dient te worden ingevuld tijdens het assessment:
 
 ## Disclaimer
 
-De informatie op deze wiki is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/afs30/issues) aan.
+De informatie op deze wiki is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://github.com/HR-ELEKTRO/stg1/issues) aan.
