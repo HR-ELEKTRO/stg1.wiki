@@ -34,7 +34,7 @@ De beoordelingshandleiding:
 
 Beoordelingsformulier dat dient te worden ingevuld tijdens het assessment:
 
-- STG1\_Beoordelingsformulier [docx](Beoordelingsdocumenten/STG1_Eindbeoordeling_Verslag_Assessment-V7.docx) [pdf](Beoordelingsdocumenten/STG1_Eindbeoordeling_Verslag_Assessment-V7.pdf)
+- STG1\_Beoordelingsformulier [pdf](Beoordelingsdocumenten/STG1_Beoordelingsformulier_2_0.pdf)
 
 ## Handige documenten
 
